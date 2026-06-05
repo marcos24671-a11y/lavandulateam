@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lavandula Team</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f6f2ff;
+color:#333;
+overflow-x:hidden;
+}
+
+/* MENÚ */
+
+header{
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+background:rgba(74,35,90,.92);
+backdrop-filter:blur(5px);
+padding:18px;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:35px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#d9c2ff;
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+background:
+linear-gradient(
+rgba(55,20,70,.60),
+rgba(55,20,70,.60)
+),
+
+url("img/hero.jpg");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+
+position:relative;
+
+padding:20px;
+}
+
+.logos{
+position:absolute;
+top:100px;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+padding:0 40px;
+}
+
+.logos img{
+height:110px;
+background:white;
+padding:10px;
+border-radius:18px;
+box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:4.5rem;
+color:white;
+text-shadow:3px 3px 10px rgba(0,0,0,.7);
+margin-bottom:20px;
+}
+
+.hero p{
+color:white;
+font-size:1.3rem;
+max-width:850px;
+margin-bottom:30px;
+line-height:1.8;
+}
+
+.btn{
+background:white;
+color:#7b4fc7;
+padding:15px 35px;
+border-radius:40px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* SECCIONES */
+
+section{
+padding:90px 10%;
+}
+
+h2{
+font-family:'Playfair Display',serif;
+font-size:3rem;
+text-align:center;
+margin-bottom:25px;
+color:#4A235A;
+}
+
+.texto{
+max-width:1000px;
+margin:auto;
+text-align:center;
+line-height:1.8;
+font-size:1.1rem;
+}
+
+/* BENEFICIOS */
+
+.beneficios-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.beneficio{
+background:white;
+padding:25px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.beneficio h3{
+color:#7b4fc7;
+margin-bottom:10px;
+}
+
+/* GALERÍA */
+
+.galeria{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.galeria div{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.galeria img{
+width:100%;
+height:230px;
+object-fit:cover;
+}
+
+.galeria p{
+padding:15px;
+text-align:center;
+font-weight:600;
+}
+
+/* PRODUCTOS */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+color:#7b4fc7;
+margin-bottom:15px;
+}
+
+.card ul{
+margin-left:20px;
+margin-top:10px;
+}
+
+/* DATOS */
+
+.datos-curiosos{
+background:#e9dfff;
+}
+
+/* CONTACTO */
+
+.contacto{
+background:#f8f4ff;
+}
+
+.contacto-info{
+text-align:center;
+line-height:2;
+font-size:1.1rem;
+}
+
+footer{
+background:#4A235A;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.6rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+
+.logos{
+padding:0 15px;
+}
+
+.logos img{
+height:70px;
+}
+
+nav{
+gap:15px;
+font-size:14px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Nosotros</a>
+<a href="#productos">Productos</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section class="hero" id="inicio">
+
+<div class="logos">
+
+<img src="img/logo-escuela.png" alt="Logo Escuela">
+
+<img src="img/logo-educando.png" alt="Logo Educando">
+
+</div>
+
+<h1>Lavandula Team</h1>
+
+<p>
+Transformamos las propiedades de la lavanda en productos naturales que promueven el bienestar, la relajación y una experiencia única para nuestros clientes.
+</p>
+
+<a href="#productos" class="btn">
+Descubrir Productos
+</a>
+
+</section>
+
+<section id="nosotros">
+
+<h2>Acerca de Nosotros</h2>
+
+<p class="texto">
+Somos un equipo de estudiantes que busca promover el uso de la lavanda mediante productos artesanales y naturales. Nuestro proyecto combina creatividad, sustentabilidad y bienestar para ofrecer alternativas innovadoras a base de esta planta aromática.
+</p>
+
+</section>
+
+<section>
+
+<h2>¿Por qué elegimos la Lavanda?</h2>
+
+<div class="beneficios-grid">
+
+<div class="beneficio">
+<h3>🌿 Natural</h3>
+<p>Producto de origen vegetal ampliamente utilizado.</p>
+</div>
+
+<div class="beneficio">
+<h3>😌 Relajación</h3>
+<p>Contribuye a generar tranquilidad y bienestar.</p>
+</div>
+
+<div class="beneficio">
+<h3>💜 Aroma Único</h3>
+<p>Fragancia reconocida en todo el mundo.</p>
+</div>
+
+<div class="beneficio">
+<h3>♻️ Sustentable</h3>
+<p>Favorece el aprovechamiento responsable de recursos naturales.</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Galería del Proyecto</h2>
+
+<div class="galeria">
+
+<div>
+<img src="img/lavanda1.jpg">
+<p>menu</p>
+</div>
+
+<div>
+<img src="img/lavanda2.jpg">
+<p>Cultivo de Lavanda</p>
+</div>
+
+<div>
+<img src="img/lavanda3.jpg">
+<p>Limonada de Lavanda</p>
+</div>
+
+<div>
+<img src="img/lavanda4.jpg">
+<p>Sirope Artesanal</p>
+</div>
+
+<div>
+<img src="img/lavanda5.jpg">
+<p>Aceite Relajante</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="productos">
+
+<h2>Nuestros Productos</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🍋 Limonada de Lavanda</h3>
+<p>Bebida refrescante con aroma floral y sabor cítrico.</p>
+
+<ul>
+<li>Lavanda natural</li>
+<li>Limón fresco</li>
+<li>Agua purificada</li>
+<li>Azúcar</li>
+<li>Hielo</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🥤 Sirope de Lavanda</h3>
+<p>Ideal para bebidas, postres y recetas especiales.</p>
+
+<ul>
+<li>Flores de lavanda</li>
+<li>Agua</li>
+<li>Azúcar</li>
+<li>Extractos naturales</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🌿 Aceite Relajante</h3>
+<p>Producto aromático utilizado para momentos de relajación.</p>
+
+<ul>
+<li>Aceite vegetal</li>
+<li>Esencia de lavanda</li>
+<li>Vitamina E</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+<section class="datos-curiosos">
+
+<h2>Datos Interesantes</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>45+ especies</h3>
+<p>Existen numerosas variedades de lavanda en el mundo.</p>
+</div>
+
+<div class="card">
+<h3>Uso medicinal</h3>
+<p>Se emplea tradicionalmente en productos para relajación.</p>
+</div>
+
+<div class="card">
+<h3>Uso gastronómico</h3>
+<p>También puede utilizarse en bebidas y alimentos.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contacto" id="contacto">
+
+<h2>Contáctanos</h2>
+
+<div class="contacto-info">
+
+<p>📍 Dolores Hidalgo C.I.N</p>
+<p>📧 lavandanatural@gmail.com</p>
+<p>📞 +52 4181058966</p>
+
+</div>
+
+</section>
+
+<footer>
+
+Proyecto Escolar "Lavanda Natural" © 2026
+
+</footer>
+
+</body>
+</html>
